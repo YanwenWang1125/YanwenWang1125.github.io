@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-11-27",
+ "last": "2026-11-28",
  "weeks": [
   {
    "label": "Week 1",
@@ -149,7 +149,8 @@ window.LOG = {
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
    ]
   }
  ],
@@ -2566,6 +2567,26 @@ window.LOG = {
     {
      "tag": "Other",
      "text": "Completed the Mitacs Globalink pre-departure steps; looked up an IBM workshop email; wrote a monthly research summary (ideas only, no numbers)."
+    }
+   ],
+   "empty": false
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "label": "",
+   "week": 10,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "xzsim LER comparison finished on Fir (16 points, 3.8–13.5 h each): the circuit with ancilla r30 removed is not worse than Shutty's original circuit re-run with new seeds; the 8 LER ratios are 0.940–0.988, the largest upper confidence bound is 1.039 (threshold 1.10), and all 8 reference points agree with the earlier run."
+    },
+    {
+     "tag": "Research",
+     "text": "Drafted the criterion for xzsim step 2: add a \"one ancilla per face\" move to the joint X/Z representation, repair it with counterexample-guided reordering, and start from the superdense and r30-removed Shutty circuits to see whether more ancillas can be saved."
+    },
+    {
+     "tag": "Research",
+     "text": "Pulled up the problem formulation draft from 11/27 for review."
     }
    ],
    "empty": false
