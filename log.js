@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-11-28",
+ "last": "2026-11-29",
  "weeks": [
   {
    "label": "Week 1",
@@ -150,7 +150,8 @@ window.LOG = {
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ]
   }
  ],
@@ -2587,6 +2588,18 @@ window.LOG = {
     {
      "tag": "Research",
      "text": "Pulled up the problem formulation draft from 11/27 for review."
+    }
+   ],
+   "empty": false
+  },
+  "2026-11-29": {
+   "date": "2026-11-29",
+   "label": "",
+   "week": 10,
+   "items": [
+    {
+     "tag": "Web",
+     "text": "Looked up the personal website address."
     }
    ],
    "empty": false
