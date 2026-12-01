@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-11-29",
+ "last": "2026-11-30",
  "weeks": [
   {
    "label": "Week 1",
@@ -152,6 +152,14 @@ window.LOG = {
     "2026-11-27",
     "2026-11-28",
     "2026-11-29"
+   ]
+  },
+  {
+   "label": "Week 12",
+   "range": "11/30–11/30",
+   "theme": "",
+   "days": [
+    "2026-11-30"
    ]
   }
  ],
@@ -2600,6 +2608,62 @@ window.LOG = {
     {
      "tag": "Web",
      "text": "Looked up the personal website address."
+    }
+   ],
+   "empty": false
+  },
+  "2026-11-30": {
+   "date": "2026-11-30",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "Problem formulation: separated the formal problem from the objective function, wrote a full English version in IEEE LaTeX, then a two-page short version (outline first, references not counted) and a plain-language companion note."
+    },
+    {
+     "tag": "Research",
+     "text": "Objective: checked whether a Pareto front or a weighted score has been used in this area. Decided not to use a weighted score as the objective, since the weights have no clear source and a weighted sum cannot pick concave points of a discrete front; weights are only used inside the search. Designing our own weights is logged as an idea."
+    },
+    {
+     "tag": "Research",
+     "text": "Read Schmid and Wille 2026 (arXiv:2611.25107) on the design space of fault-tolerant state preparation and how they state their problem and objective. Their rewrites keep faults one-to-one and stay fault-tolerant in any context; ours only keep this circuit's distance ≥ d, a larger search space, and merging, deleting or swapping flag CNOTs leaves the fault-equivalence class in one step, which is why each step needs a certificate."
+    },
+    {
+     "tag": "Research",
+     "text": "The certificate tools (projection P, theorem D, lemma S) are not tied to flags, and lemma S covers CNOT reordering, which mainstream scheduling work (PropHunt, AlphaSyndrome, Strikis) does without exact distance checks. Logged ideas: apply certificates to scheduling, to non-flag circuits, and to rounds that measure X and Z together."
+    },
+    {
+     "tag": "Research",
+     "text": "swapsurf (swap certificates on surface-code circuits without flags; Trillium and Fir): first tier. On 984 child circuits the certificate matches exact distance one by one, 0 false accepts and 0 false rejects; the d = 7 baseline is proven in both bases. Speed: first tier against MILP R = 2 (491× faster at d = 7), second against tropidist R = 2, third against tropidist R = 5.",
+     "sub": [
+      "Follow-up: counting both Pauli ends of gate faults, every rejected witness contains a hook on the reordered stabilizer that is parallel to a logical operator (d = 5: 768/768, d = 7: 576/576)."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "xzsim step 2 (Trillium): third tier. Merging one face onto one ancilla in a joint X/Z round always drops distance (superdense 5 → 4, Shutty 7 → 6), and counterexample-guided reordering repairs 0 of 107; all 280 tropidist runs exact."
+    },
+    {
+     "tag": "Courses",
+     "text": "CS9548 final project: checked presentation and report requirements on OWL and wrote a plan. Ran leave-one-family-out experiments on UNSW-NB15 with 11 detectors plus fusion (3 seeds):",
+     "sub": [
+      "Random split → LOFO: Random Forest detection at 1% FPR drops from 97% to 89% on average (Fuzzers 78% → 42%).",
+      "RF AUROC 0.994, MLP 0.987; best benign-only method GMM 0.911; fusion 0.966; removing TTL features costs RF only 1 point.",
+      "Made the slides (pptx, then a Beamer version from an Overleaf template, compiled locally) and a speaker script."
+     ]
+    },
+    {
+     "tag": "TA",
+     "text": "CS3357: made a one-page Course Feedback (Exercise 0) PDF; looked into a question on a Kurose–Ross routing exercise where link-state and distance-vector answers disagree."
+    },
+    {
+     "tag": "Jobs",
+     "text": "Prepared for a technical internship interview on ransomware-resilient distributed storage: mock interview, Q&amp;A draft, and questions to ask."
+    },
+    {
+     "tag": "Other",
+     "text": "Installed vibe-learning."
     }
    ],
    "empty": false
