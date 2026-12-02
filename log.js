@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-11-30",
+ "last": "2026-12-01",
  "weeks": [
   {
    "label": "Week 1",
@@ -156,10 +156,11 @@ window.LOG = {
   },
   {
    "label": "Week 12",
-   "range": "11/30–11/30",
+   "range": "11/30–12/1",
    "theme": "",
    "days": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   }
  ],
@@ -2664,6 +2665,62 @@ window.LOG = {
     {
      "tag": "Other",
      "text": "Installed vibe-learning."
+    }
+   ],
+   "empty": false
+  },
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "swapsurf step 2 on the BB code [[72,12,6]] (Trillium): first tier. Extended lemma S to reordering one half only. On 1,080 child circuits (4,320 DEMs) the swap certificate matches exact distance one by one, 0 false accepts and 0 false rejects; all 1,008 rejected witnesses are hooks on the reordered stabilizer. The certificate is 5–195× slower than tropidist here."
+    },
+    {
+     "tag": "Research",
+     "text": "paving (how to choose a reordering before any merge is rejected), step 1 (Trillium, 8,334 MILPs all proven): second tier. The witness points to where to reorder but saves nothing new.",
+     "sub": [
+      "Both known answers recovered; 16 of 30 rejected merges repaired, all among the 23 a single swap already repairs, and 0 of the 7 it cannot.",
+      "Repair rate 11.6% (324/2,806) in witness segments against 5.6% (1,737/31,195) in control segments."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "paving step 2, two reorderings for the 6 remaining merges (Trillium, about 545 core-hours): first tier. Of 1,414,984 orders only one merge (Liou 30) is repaired, by 1,057 pairs; the other 5 get 0 from 1.33 million orders. The second-step witness segment is not better than control (0.43% against 1.43%)."
+    },
+    {
+     "tag": "Research",
+     "text": "Paths where distance drops and later returns: in one example, merge first then 6 swaps gives distance 4 six times and then ≥ 5, while swaps first then merge never drops. dipall (Trillium, 1,058 MILPs all proven): first tier, all 1,532 merge-then-reorder orders that return to d can be reordered into a path that never drops, 0 exceptions."
+    },
+    {
+     "tag": "Research",
+     "text": "Problem and objective: the Pareto front and \"fewest ancillas under each budget\" are the same thing; the front is only over circuits found so far and the search can continue from it; LER stays a constraint (one-sided non-inferiority test, at most 10% worse than the start circuit), not a final selector. Added a worked example to the two-page PDF."
+    },
+    {
+     "tag": "Research",
+     "text": "Logged two ideas: when the certificate rejects, recheck the witness on the child circuit (accepts are always correct, a rejected witness can be a false alarm); and write the trade-off between ancillas, gates and depth as an expression."
+    },
+    {
+     "tag": "Research",
+     "text": "Built an idea board that lists each idea, its status and its result; imported 43 items from the old tracking note, and added a rule that starts drafting an item once its prerequisite is done."
+    },
+    {
+     "tag": "Research",
+     "text": "Made a 9-slide deck from the two-page problem formulation and reorganized the progress report folder into one dated folder per meeting."
+    },
+    {
+     "tag": "Research",
+     "text": "Meeting, four action items: write the problem as math (after comparing fault-equivalent and non-fault-equivalent formulations), give expressions for ancillas A, gates G and depth D, find the trade-off among them, and write out the math of LER. Same day: a comparison of the two formulations, definitions of A, G, D and LER, the certificate in math (following the code), and the problem statement, combined into an 8-page LaTeX document."
+    },
+    {
+     "tag": "Research",
+     "text": "Literature check on a relation between qubit count, gate count and depth: no general formula, only asymptotic bounds in special settings (Jiang et al. on ancilla–depth trade-off for CNOT circuits, Delfosse et al. depth ≥ Ω(n/√N) on 2D local hardware, depth ≥ Tanner-graph degree with one ancilla per check); nothing for flag syndrome extraction with a distance constraint. Added Delfosse 2021, Sato–Suzuki 2025 and Shaw–Terhal 2026 to the paper library."
+    },
+    {
+     "tag": "Tutoring",
+     "text": "Prepared worked answers for two chemistry project worksheets, one on pH and acid rain."
     }
    ],
    "empty": false
