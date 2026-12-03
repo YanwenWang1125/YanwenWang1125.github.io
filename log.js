@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-12-01",
+ "last": "2026-12-02",
  "weeks": [
   {
    "label": "Week 1",
@@ -156,11 +156,12 @@ window.LOG = {
   },
   {
    "label": "Week 12",
-   "range": "11/30–12/1",
+   "range": "11/30–12/2",
    "theme": "",
    "days": [
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   }
  ],
@@ -2721,6 +2722,64 @@ window.LOG = {
     {
      "tag": "Tutoring",
      "text": "Prepared worked answers for two chemistry project worksheets, one on pH and acid rain."
+    }
+   ],
+   "empty": false
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "octflag (how many flags the octagon syndrome qubit of [[17,1,5]] needs; Trillium): first tier. Self-checks showed the drafted criterion missed the hook right after a flag CNOT (51,840 of 5,160,960 configurations scored 5 instead of 4), so the all-position fault model was used. In class 𝒢, 5-round distance 5 needs at least 2 flags on the octagon qubit, so the CNOT depth per half is D ≥ 12; circuit 9b69969a reaches 12, so 12 is the minimum. Added to the definitions document."
+    },
+    {
+     "tag": "Research",
+     "text": "a10g54 (can [[17,1,5]] reach the corner (A, G, D) = (10, 54, 12); Fir, two independent programs): first tier. Both programs find 0 live designs, positive controls 137/137, negative controls 25/25, and identical output on 100,000 random designs. So A = 10 implies G ≥ 56 and the corner is not reachable; 9066091b reaches 56. The only flag splits that survive without the octagon line are {0,1,2,4}/{3,5,6}."
+    },
+    {
+     "tag": "Research",
+     "text": "gen19 (do the general A, G, D lower bounds hold and are they tight on [[19,1,5]]; Fir): the bounds give G ≥ 60, D ≥ 8 and A ≥ 12 at D = 8, and the front point (12, 60, 8) meets all three exactly. The full run satisfies every first-tier condition; 159 proven circuits missing from the list were fetched from cluster archives for a supplementary check before the verdict. Finalized the gen19 note and corrected an earlier claim about weight-6 stabilizers."
+    },
+    {
+     "tag": "Research",
+     "text": "Read Rodatz et al., Fault Tolerance by Construction, sections 2.2, 2.3, 3.1, 3.2 and 5.2 (fault equivalence requires the same fault locations and the same fault count), with questions logged in notes."
+    },
+    {
+     "tag": "Research",
+     "text": "Rewrote the problem formulation in English and math, framed as certified rewriting: given a syndrome-extraction circuit C with proven d₅(C) ≥ d and a local rewrite C′ = m(C), under what conditions can a checkable certificate built from the parent's distance guarantee and the rewrite's effect on fault propagation prove d₅(C′) ≥ d. The Pareto front is a result set, not a quantified objective, and the objective text was rewritten to say so. The idea board now shows each item's result; the A/G/D trade-off (what one fewer qubit costs in gates and depth) went into the notes."
+    },
+    {
+     "tag": "Research",
+     "text": "EQE-QAOA on hardware, (7,3,3,7) graph with 20 nodes (ibm_quebec, 12 circuits × 4000 shots): with 9 qubits, the best 10% of samples at layers 3–5 are all optimal cuts, and 483–569 of 4000 shots hit the optimum, about 70,000× random guessing. Full 20-qubit QAOA falls to 0.64–0.77 from layer 4 on, close to random (0.63). Drew the problem graph."
+    },
+    {
+     "tag": "Research",
+     "text": "EQE-QAOA, looking for a better graph (all on Rorqual, no QPU):",
+     "sub": [
+      "Scaling: at 126 nodes EQE uses 11 qubits against 126–128, and its two-qubit gates per layer drop from 0.50× to 0.16–0.17× of full QAOA, but its two-qubit depth is larger (5166 against 2747 for (63,63) at p = 2).",
+      "Numerical mixer synthesis saves only about 10% of gates over Qiskit; stopped.",
+      "Cheaper mixer over 24 graph configurations, then full noise simulation: the 15-15 graph is best, 30 nodes on 7 qubits with about 200 two-qubit gates, approximation ratio 0.81 and P(opt) 0.33 under noise (v2 mixer: 0.54 and 0.03).",
+      "Submitted 15-15 to hardware (11 circuits × 4000 shots)."
+     ]
+    },
+    {
+     "tag": "Courses",
+     "text": "CS9548: gave the final project presentation (revised slides and script that morning) and submitted A3 and A4 (notebooks and reports); CS9833: submitted A3 (CTF challenge 3). Checked all three submissions read-only."
+    },
+    {
+     "tag": "TA",
+     "text": "CS3357: matched Zoom attendance of the IBM guest lecture against the class list and entered it in the gradebook as a new attendance item, reading every value back."
+    },
+    {
+     "tag": "Learning",
+     "text": "Attended the IBM Quantum Road to Practitioner info session, wrote notes, and filled in the application for the January 2027 cohort."
+    },
+    {
+     "tag": "Web",
+     "text": "Q-AICON lab site: project pages now show photos before diagrams; rebuilt and pushed."
     }
    ],
    "empty": false
