@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-12-02",
+ "last": "2026-12-03",
  "weeks": [
   {
    "label": "Week 1",
@@ -156,12 +156,13 @@ window.LOG = {
   },
   {
    "label": "Week 12",
-   "range": "11/30–12/2",
+   "range": "11/30–12/3",
    "theme": "",
    "days": [
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   }
  ],
@@ -2780,6 +2781,73 @@ window.LOG = {
     {
      "tag": "Web",
      "text": "Q-AICON lab site: project pages now show photos before diagrams; rebuilt and pushed."
+    }
+   ],
+   "empty": false
+  },
+  "2026-12-03": {
+   "date": "2026-12-03",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "Fixed the core question in writing: for a syndrome-extraction circuit with a proven distance, can each local ancilla-saving rewrite (merging flags, reordering CNOTs) be certified from the parent's distance guarantee and the rewrite's effect on fault propagation alone. Wrote down what the month of detours taught me. Moved the root code_*/logs folders into results/&lt;exp&gt;/logs."
+    },
+    {
+     "tag": "Research",
+     "text": "Novelty: it comes from scaling and generalization, not from extra restrictions. Wrote how we differ from the closest work (Jeon–Lee–Kim, Liou–Lai). Drafted and confirmed criteria for three experiments: opt1, certscale, qldpc4."
+    },
+    {
+     "tag": "Research",
+     "text": "Read Liou et al., versatile flag-sharing syndrome extraction (arXiv 2407.00607), with notes. Their schemes trade depth against ancillas; their lemmas are rewrite rules that are safe in every context; they mainly reduce depth, we reduce ancillas. Liou's figure-20 circuit has A·D = 15 × 14 = 210."
+    },
+    {
+     "tag": "Research",
+     "text": "Problem formulation PDF: rewrote the optimization objective section as one aligned column, cleaned up headings and wording, moved the certified reachable set to the certificate section. Noted a cost formula J(c) = w_A·A + w_G·G + w_D·D as an idea."
+    },
+    {
+     "tag": "Research",
+     "text": "opt1 (general ancilla lower bound A_LB on other codes and distances; Fir): second tier. Two independent programs agree on 31 of 32 cells with 0 violations.",
+     "sub": [
+      "Gap between the best recorded circuit and A_LB: surface codes d = 3, 5, 7 and color code d = 5: 0; [[31,1,7]]: 7 (18 against 25); gross code: 54 (90 against 144).",
+      "Drafted step 2 (search for fewer ancillas on [[31,1,7]] and gross without raising G or D); the gross search is running on Trillium.",
+      "Flag sharing on gross: 35 of 37 pair classes have alive configurations, so not decided; the gross bound stays A ≥ 108. The [[31,1,7]] control (F ≤ 2 all unsat) passes; F = 3 submitted."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "certscale (certificates on other code families and larger d): part 1 notes final, one open point proved, one half counterexample and half proved; 5-round and d = 5 checks pass. Start-circuit MILPs submitted on Fir; all 28 tropidist start runs on Trillium exact."
+    },
+    {
+     "tag": "Research",
+     "text": "qldpc4 (one flag per check on a family of BB codes): calibrated the tool on IBM's unflagged circuits. bb72, bb90, bb108 and bb144 (8 circuits) match the literature distances (6, 8, 8, 10); bb288 not finished within 3600 s. An earlier mismatch was a bug in our replay, now fixed."
+    },
+    {
+     "tag": "Research",
+     "text": "EQE-QAOA on hardware (ibm_quebec):",
+     "sub": [
+      "15-15 graph: best AR 0.813 and P(opt) 0.328 (42× the label-uniform baseline) against 0.531 and 0.0003 for full QAOA; wrote an English report.",
+      "Three asymmetric, non-bipartite graphs (from a scan of 24): best AR 0.836, 0.782, 0.858 against 0.631, 0.611, 0.700 for full QAOA, with half to a third of the qubits; report written.",
+      "Borrowed the FT search method for whole-circuit routing: round 2 cuts two-qubit gates by 22–42% against Qiskit's best routing. On hardware (32 circuits), routing search with CZ only raises AR by 0.045 on average (7 of 8); with native RZZ it does not (−0.072). Best 15-15 result so far: 0.897, P(opt) 0.578.",
+      "Paper estimate for iceberg error detection: +0.03–0.05 AR at the cost of about 40% of shots and 3–5 more qubits; not run on hardware."
+     ]
+    },
+    {
+     "tag": "Learning",
+     "text": "IBM Road to Practitioner: wrote up the info-session transcript as a PDF."
+    },
+    {
+     "tag": "TA",
+     "text": "CS3357: downloaded the chapter 1–6 slides and checked every final exam question against them; made the Course Feedback PDF for attendance 10."
+    },
+    {
+     "tag": "Tutoring",
+     "text": "Worked through one chemistry project and wrote the answers into the PDF."
+    },
+    {
+     "tag": "Jobs",
+     "text": "Checked the status of the security internship interview (not yet scheduled) and drafted a follow-up message."
     }
    ],
    "empty": false
