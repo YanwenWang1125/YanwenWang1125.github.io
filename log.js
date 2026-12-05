@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-12-03",
+ "last": "2026-12-04",
  "weeks": [
   {
    "label": "Week 1",
@@ -156,13 +156,14 @@ window.LOG = {
   },
   {
    "label": "Week 12",
-   "range": "11/30–12/3",
+   "range": "11/30–12/4",
    "theme": "",
    "days": [
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ]
   }
  ],
@@ -2848,6 +2849,81 @@ window.LOG = {
     {
      "tag": "Jobs",
      "text": "Checked the status of the security internship interview (not yet scheduled) and drafted a follow-up message."
+    },
+    {
+     "tag": "Learning",
+     "text": "QEC basics: the encode / syndrome extraction / decode pipeline, what a stabilizer is, why one logical qubit needs many data qubits, and how repeated rounds handle errors during syndrome extraction. Also the relation between LER, physical error rate p and the pseudo-threshold."
+    },
+    {
+     "tag": "Research",
+     "text": "Wrote down what the month of searching for the first question taught me, so the next one takes fewer detours."
+    },
+    {
+     "tag": "Research",
+     "text": "Moved five code_*/logs folders of the FT project into results/&lt;exp&gt;/logs."
+    }
+   ],
+   "empty": false
+  },
+  "2026-12-04": {
+   "date": "2026-12-04",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "Fir login nodes were down all day (still no SSH banner at 22:33 after 72 checks). Duplicated the waiting jobs elsewhere: certscale start MILPs on Rorqual (prep matches Fir's 11,089 data files; first submission failed because compute nodes lack /usr/bin/time, fixed and resubmitted), the opt1 [[31,1,7]] F = 3 run on Trillium."
+    },
+    {
+     "tag": "Research",
+     "text": "qldpc4 finished, first tier: with one flag per check, [[72,12,6]], [[90,8,10]], [[108,8,10]] and [[144,12,12]] all reach the code distance with exact values; bb288 did not finish within 3600 s (lower bounds 13–15). Of 20 bb72 MILPs, 1 was proved (6954 s, agrees with tropidist), 19 hit the 7200 s limit."
+    },
+    {
+     "tag": "Research",
+     "text": "opt1 step 2 on the gross code: the search stopped at its planned 23 h mark at generation 16 with min A still 144; the next job resumes it."
+    },
+    {
+     "tag": "Research",
+     "text": "Formulation document:",
+     "sub": [
+      "The A_LB proof appendix was checked against the two notes by an independent agent, no errors; finalized after 7 wording fixes. Added the Pato et al. citation.",
+      "Literature check (8 web searches): found no exact ancilla lower bound under a distance, CNOT and depth budget; Pato et al.'s no-go may already cover the [[31,1,7]] octagon needing ≥ 2 flags.",
+      "Added the circuit definition up front, a formula for the certificate's speed-up over MILP, and a complexity bound with a cost-vs-d plot. The model predicts the gain shrinks past d = 7; the sentence about large d waits for the d = 9 runs."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "EQE-QAOA hardware retest (ibm_quebec, 39 circuits): native-RZZ circuits that did badly on 12/3 all used 8 specific qubit pairs.",
+     "sub": [
+      "Avoiding those pairs, native RZZ with routing search beats the current method on 6 of 8 (+0.030 on average, just meeting the bar), but not native RZZ with Qiskit routing (2 of 8).",
+      "CZ-only routing search wins again: 8 of 8, +0.055.",
+      "The 7 old bad circuits rerun unchanged are still 0.14–0.23 below prediction: those pairs are persistently bad and IBM's calibration data does not show it. Best AR so far: 0.896 (15-15 graph, P(opt) 0.60).",
+      "Two new circuits also dropped by 0.17–0.19; a cluster analysis looks for other bad pairs."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "Added circuit depth tables and circuit drawings to the three-graph hardware report (e.g. graph 11: best EQE 60 two-qubit gates, 2Q depth 45, against 222 and 137 for full QAOA), and prepared to present it."
+    },
+    {
+     "tag": "Research",
+     "text": "Weekly report for Prof. Fang: appended this week's work."
+    },
+    {
+     "tag": "Jobs",
+     "text": "Security internship interview. Built a desktop interview-assistant app that transcribes the call live and drafts short, spoken-style answers from my background (STAR for behavioral questions), with AssemblyAI / OpenAI / Deepgram speech-to-text and Claude / OpenAI for answers. Prepared answers and questions for the interviewer, did the interview, and wrote up notes afterwards."
+    },
+    {
+     "tag": "Other",
+     "text": "Built a personal Notion-style meeting notes app on the same base: records a meeting, transcribes it, exports Markdown or PDF; wrote the README and packaged it."
+    },
+    {
+     "tag": "TA",
+     "text": "CS3357 final exam: added two blank pages and checked the question count; worked on another course's final exam document."
+    },
+    {
+     "tag": "Courses",
+     "text": "Filled in the form to enroll in a grad course outside my program (ECE9711); looked up quantum physics courses, auditing rules, the Winter 2027 timetable and a CS9840 outline."
     }
    ],
    "empty": false
