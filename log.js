@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-12-04",
+ "last": "2026-12-05",
  "weeks": [
   {
    "label": "Week 1",
@@ -156,14 +156,15 @@ window.LOG = {
   },
   {
    "label": "Week 12",
-   "range": "11/30–12/4",
+   "range": "11/30–12/5",
    "theme": "",
    "days": [
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
    ]
   }
  ],
@@ -2924,6 +2925,40 @@ window.LOG = {
     {
      "tag": "Courses",
      "text": "Filled in the form to enroll in a grad course outside my program (ECE9711); looked up quantum physics courses, auditing rules, the Winter 2027 timetable and a CS9840 outline."
+    },
+    {
+     "tag": "Research",
+     "text": "EQE-QAOA follow-up cluster analysis of the bad native-RZZ circuits: each of the 9 uses at least one qubit pair that appears only in bad circuits. The 7 old ones sit in the same two chip regions; the 2 new ones each sit in a separate region whose pairs no other RZZ circuit used in two days. Exploratory, to be confirmed with new hardware data."
+    }
+   ],
+   "empty": false
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "opt1 step 2 on the gross code finished (46 h budget, 31 generations): min A dropped from 144 to 143 at generation 19 through one flag merge; the Pareto front is the single point (143, 576, 8).",
+     "sub": [
+      "Verification: all 10 circuits with A = 143 pass (40 lines, tropidist exact distance 12, both replays OK); the local check agrees, A_LB is 90, so the gap is 53.",
+      "Conclusion for the gross half: verified minimum of 143 ancillas against the 144 record. The overall tier waits for [[31,1,7]]."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "opt1 [[31,1,7]] F = 3 on Trillium hit the 84,000 s limit on both tasks with no verdict; 68 subtrees remain. The Fir copy is still unreadable because Fir's login nodes are down."
+    },
+    {
+     "tag": "Research",
+     "text": "certscale on Rorqual:",
+     "sub": [
+      "Start-circuit MILPs: 28 results, 20 proved, 8 hit the 24 h limit, none lost distance.",
+      "[[31,1,7]] R = 2: certificate accepts 206 = MILP keeps 206, rejects 452 = MILP loses 452; no false accepts or rejects.",
+      "A submission script submitted most step-4b jobs twice; held the duplicates, cancelled 8 after checking every result file, and added job dependencies so it cannot recur.",
+      "Step 4 (c17, c31, s5, s7, s9 at R = 2 and 5): every finished table has 0 false accepts and 0 false rejects, including 800/800 proved lines for s9 R = 2. tropidist computed 2,606 lines exact in 6 minutes and matches MILP row by row on c17 R = 5; on d = 9 it takes seconds per line, hundreds of times faster than the certificate."
+     ]
     }
    ],
    "empty": false
