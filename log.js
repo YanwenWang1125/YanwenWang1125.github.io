@@ -1,7 +1,7 @@
 // Generated from Daily_Log_EN.md by .claude/build-log.mjs. Edit the markdown, not this file.
 window.LOG = {
  "first": "2026-09-17",
- "last": "2026-12-05",
+ "last": "2026-12-06",
  "weeks": [
   {
    "label": "Week 1",
@@ -156,7 +156,7 @@ window.LOG = {
   },
   {
    "label": "Week 12",
-   "range": "11/30–12/5",
+   "range": "11/30–12/6",
    "theme": "",
    "days": [
     "2026-11-30",
@@ -164,7 +164,8 @@ window.LOG = {
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   }
  ],
@@ -2959,6 +2960,33 @@ window.LOG = {
       "A submission script submitted most step-4b jobs twice; held the duplicates, cancelled 8 after checking every result file, and added job dependencies so it cannot recur.",
       "Step 4 (c17, c31, s5, s7, s9 at R = 2 and 5): every finished table has 0 false accepts and 0 false rejects, including 800/800 proved lines for s9 R = 2. tropidist computed 2,606 lines exact in 6 minutes and matches MILP row by row on c17 R = 5; on d = 9 it takes seconds per line, hundreds of times faster than the certificate."
      ]
+    },
+    {
+     "tag": "Research",
+     "text": "certscale: installed tropidist on Rorqual (same files as on Trillium, checksums match); a two-line test matched Trillium, and a second full tropi run of the same 2,606 lines was submitted."
+    }
+   ],
+   "empty": false
+  },
+  "2026-12-06": {
+   "date": "2026-12-06",
+   "label": "",
+   "week": 11,
+   "items": [
+    {
+     "tag": "Research",
+     "text": "certscale: the second tropi run on Rorqual finished in 6 minutes and is identical line by line to the Trillium run.",
+     "sub": [
+      "Same-CPU timing: at d = 5 the certificate is about 1.6x faster than tropidist and both are about 100x faster than MILP; at d = 9, R = 5 tropidist takes under 3 s per line while the certificate takes 2,000–2,600 s, about 700–940x slower."
+     ]
+    },
+    {
+     "tag": "Research",
+     "text": "certscale certificate on bb90 R = 2 (400 lines, 9 h): all 200 X lines accepted; on Z, 33 accepted and 167 hit the 6 h per-line budget. All 233 accepted lines keep distance (0 false accepts), coverage 233/400. How to count the timed-out lines and whether to rerun them with a larger budget is left for my decision."
+    },
+    {
+     "tag": "Research",
+     "text": "The Rorqual connection dropped at 07:03 with 7 certscale jobs still running on the cluster; reconnecting waits for my approval."
     }
    ],
    "empty": false
