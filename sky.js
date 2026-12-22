@@ -538,7 +538,7 @@
     canvas.focus({ preventScroll: true });
   }
   document.getElementById("close").addEventListener("click", closePanel);
-  // the daily log links back to stars on the map
+  // the projects and timeline pages link back to stars on the map
   window.openStar = (id) => { const s = byId.get(id); if (s) open(s); };
   // the story under my name: each linked phrase opens its star
   document.querySelectorAll(".who [data-star]").forEach((a) => a.addEventListener("click", (e) => {

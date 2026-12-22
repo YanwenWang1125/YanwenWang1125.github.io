@@ -47,6 +47,6 @@ Outside research I read, game, cook and play badminton. Sometimes a game turns i
 
 ## About this site
 
-The homepage is an interactive star map. I'm the star in the middle; the stars around me are my research, projects, knowledge, code, story and life. There's also a daily log of the PhD, a projects page and a timeline.
+The homepage is an interactive star map. I'm the star in the middle; the stars around me are my research, projects, knowledge, code, story and life. There's also a projects page and a timeline.
 
-Plain HTML, CSS and JavaScript, no build step. The stars live in `data.js`, the daily log in `log.js`, and the projects and timeline pages in `projects.js` and `timeline.js`.
+Plain HTML, CSS and JavaScript, no build step. The stars live in `data.js`, and the projects and timeline pages in `projects.js` and `timeline.js`.

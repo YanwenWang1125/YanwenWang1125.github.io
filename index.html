@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
   <title>Yanwen Wang</title>
-  <meta name="description" content="Yanwen Wang, PhD student at Western University, using machine learning to make quantum computers fault tolerant. An interactive map of research, projects, knowledge and story, with a daily log.">
+  <meta name="description" content="Yanwen Wang, PhD student at Western University, using machine learning to make quantum computers fault tolerant. An interactive map of research, projects, knowledge and story.">
   <meta name="theme-color" content="#04060c">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body>
   <canvas id="sky" tabindex="0" aria-label="Star map. Use the left and right arrow keys to move between stars and Enter to open one."></canvas>
@@ -62,7 +62,6 @@
       <button class="pill-btn" id="indexToggle" aria-expanded="false" aria-controls="index">All stars</button>
       <button class="pill-btn" data-open="projects" aria-expanded="false" aria-controls="projects">Projects</button>
       <button class="pill-btn" data-open="timeline" aria-expanded="false" aria-controls="timeline">Timeline</button>
-      <button class="pill-btn log-btn" id="logToggle" aria-expanded="false" aria-controls="log"><span class="spark" aria-hidden="true"></span><span class="wide-only">Daily log</span><span class="narrow-only">Log</span></button>
       <button class="pill-btn narrow-only" data-connect aria-controls="connect">Connect</button>
     </nav>
     <p class="place"><span>London, Ontario · 43.0° N, 81.2° W</span> <span id="clock"></span></p>
@@ -74,25 +73,6 @@
     <button class="close" id="close" aria-label="Close">×</button>
     <div id="panelBody"></div>
   </aside>
-
-  <section id="log" class="log" aria-labelledby="logTitle" hidden>
-    <div class="log-inner">
-      <header class="log-head">
-        <div>
-          <h2 id="logTitle" data-type="log">Daily log</h2>
-          <p class="story">On 17 September 2026 I started a PhD knowing almost no quantum computing. Seven weeks later I was searching for error-correction circuits that need fewer qubits than the best published design. This is every day in between.</p>
-          <p class="story-hint">The busier the day, the brighter its star. Flip the pages, or follow the story below.</p>
-        </div>
-        <button class="close log-close" aria-label="Close the daily log">×</button>
-      </header>
-      <ol class="beats" id="logBeats" aria-label="Turning points"></ol>
-      <div class="log-tags" id="logTags" aria-label="Show one kind of entry"></div>
-      <div class="log-body">
-        <div class="log-cal" id="logCal"></div>
-        <article class="log-day" id="logDay" aria-live="polite"></article>
-      </div>
-    </div>
-  </section>
 
   <section id="projects" class="log projects" aria-labelledby="pjTitle" hidden>
     <div class="log-inner">
@@ -128,12 +108,10 @@
     <p class="noscript">This map needs JavaScript. Write to <a href="mailto:yanwenwang1125@gmail.com">yanwenwang1125@gmail.com</a> or see <a href="https://github.com/YanwenWang1125">github.com/YanwenWang1125</a>.</p>
   </noscript>
 
-  <script src="type.js?v=18"></script>
-  <script src="data.js?v=18"></script>
-  <script src="log.js?v=18"></script>
-  <script src="sky.js?v=18"></script>
-  <script src="calendar.js?v=18"></script>
-  <script src="timeline.js?v=18"></script>
-  <script src="projects.js?v=18"></script>
+  <script src="type.js?v=19"></script>
+  <script src="data.js?v=19"></script>
+  <script src="sky.js?v=19"></script>
+  <script src="timeline.js?v=19"></script>
+  <script src="projects.js?v=19"></script>
 </body>
 </html>
